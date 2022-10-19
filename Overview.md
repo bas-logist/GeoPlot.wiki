@@ -22,6 +22,7 @@ pip:
 pip install pipwin
 pipwin install gdal
 pipwin install Fiona
+pip install cartopy
 pip install bas-geoplot
 ```
 
@@ -30,5 +31,6 @@ Github:
 pip install pipwin
 pipwin install gdal
 pipwin install Fiona
+pip install cartopy
 python setup.py install
 ```
